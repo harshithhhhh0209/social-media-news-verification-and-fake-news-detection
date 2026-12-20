@@ -1,0 +1,354 @@
+{
+  "trained_at": "2026-12-20T05:02:40.845740+00:00",
+  "best_model_key": "svm",
+  "best_model_name": "Support Vector Machine (LinearSVC)",
+  "low_confidence_threshold": 0.65,
+  "positive_class": "Fake (1)",
+  "dataset": {
+    "total_rows": 14905,
+    "train_rows": 11924,
+    "test_rows": 2981,
+    "genuine_count": 7500,
+    "fake_count": 7405,
+    "sources": [
+      {
+        "source": "COVID-19 Fake News (CONSTRAINT 2021)",
+        "total": 7000,
+        "genuine": 3500,
+        "fake": 3500
+      },
+      {
+        "source": "FakeNewsNet (GossipCop)",
+        "total": 7000,
+        "genuine": 3500,
+        "fake": 3500
+      },
+      {
+        "source": "FakeNewsNet (PolitiFact)",
+        "total": 905,
+        "genuine": 500,
+        "fake": 405
+      }
+    ]
+  },
+  "tfidf": {
+    "vocabulary_size": 21088,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 30000,
+    "min_df": 2,
+    "sublinear_tf": true
+  },
+  "models": {
+    "logistic_regression": {
+      "key": "logistic_regression",
+      "name": "Logistic Regression",
+      "accuracy": 0.8343,
+      "precision": 0.8359,
+      "recall": 0.8292,
+      "f1_score": 0.8325,
+      "roc_auc": 0.919,
+      "cv_f1_mean": 0.8235,
+      "cv_f1_std": 0.0088,
+      "confusion_matrix": {
+        "tn": 1259,
+        "fp": 241,
+        "fn": 253,
+        "tp": 1228
+      },
+      "train_time_seconds": 0.592,
+      "avg_inference_ms": 0.0005,
+      "per_source": {
+        "COVID-19 Fake News (CONSTRAINT 2021)": {
+          "count": 1400,
+          "accuracy": 0.9079,
+          "f1_score": 0.9065
+        },
+        "FakeNewsNet (GossipCop)": {
+          "count": 1400,
+          "accuracy": 0.7693,
+          "f1_score": 0.7711
+        },
+        "FakeNewsNet (PolitiFact)": {
+          "count": 181,
+          "accuracy": 0.768,
+          "f1_score": 0.7375
+        }
+      }
+    },
+    "naive_bayes": {
+      "key": "naive_bayes",
+      "name": "Naive Bayes (MultinomialNB)",
+      "accuracy": 0.8202,
+      "precision": 0.7883,
+      "recall": 0.8724,
+      "f1_score": 0.8282,
+      "roc_auc": 0.9121,
+      "cv_f1_mean": 0.822,
+      "cv_f1_std": 0.0042,
+      "confusion_matrix": {
+        "tn": 1153,
+        "fp": 347,
+        "fn": 189,
+        "tp": 1292
+      },
+      "train_time_seconds": 0.011,
+      "avg_inference_ms": 0.0014,
+      "per_source": {
+        "COVID-19 Fake News (CONSTRAINT 2021)": {
+          "count": 1400,
+          "accuracy": 0.9,
+          "f1_score": 0.8969
+        },
+        "FakeNewsNet (GossipCop)": {
+          "count": 1400,
+          "accuracy": 0.7486,
+          "f1_score": 0.7761
+        },
+        "FakeNewsNet (PolitiFact)": {
+          "count": 181,
+          "accuracy": 0.7569,
+          "f1_score": 0.7684
+        }
+      }
+    },
+    "svm": {
+      "key": "svm",
+      "name": "Support Vector Machine (LinearSVC)",
+      "accuracy": 0.8366,
+      "precision": 0.8372,
+      "recall": 0.8332,
+      "f1_score": 0.8352,
+      "roc_auc": 0.9185,
+      "cv_f1_mean": 0.8253,
+      "cv_f1_std": 0.009,
+      "confusion_matrix": {
+        "tn": 1260,
+        "fp": 240,
+        "fn": 247,
+        "tp": 1234
+      },
+      "train_time_seconds": 0.334,
+      "avg_inference_ms": 0.0051,
+      "per_source": {
+        "COVID-19 Fake News (CONSTRAINT 2021)": {
+          "count": 1400,
+          "accuracy": 0.9171,
+          "f1_score": 0.9158
+        },
+        "FakeNewsNet (GossipCop)": {
+          "count": 1400,
+          "accuracy": 0.7671,
+          "f1_score": 0.7698
+        },
+        "FakeNewsNet (PolitiFact)": {
+          "count": 181,
+          "accuracy": 0.7514,
+          "f1_score": 0.7205
+        }
+      }
+    },
+    "random_forest": {
+      "key": "random_forest",
+      "name": "Random Forest",
+      "accuracy": 0.7826,
+      "precision": 0.7753,
+      "recall": 0.792,
+      "f1_score": 0.7836,
+      "roc_auc": 0.8695,
+      "cv_f1_mean": 0.7737,
+      "cv_f1_std": 0.0116,
+      "confusion_matrix": {
+        "tn": 1160,
+        "fp": 340,
+        "fn": 308,
+        "tp": 1173
+      },
+      "train_time_seconds": 1.924,
+      "avg_inference_ms": 0.0417,
+      "per_source": {
+        "COVID-19 Fake News (CONSTRAINT 2021)": {
+          "count": 1400,
+          "accuracy": 0.8557,
+          "f1_score": 0.8543
+        },
+        "FakeNewsNet (GossipCop)": {
+          "count": 1400,
+          "accuracy": 0.7179,
+          "f1_score": 0.7304
+        },
+        "FakeNewsNet (PolitiFact)": {
+          "count": 181,
+          "accuracy": 0.7182,
+          "f1_score": 0.6434
+        }
+      }
+    }
+  },
+  "top_global_terms": {
+    "fake": [
+      {
+        "term": "coronavirus",
+        "weight": 9.461
+      },
+      {
+        "term": "trump",
+        "weight": 4.872
+      },
+      {
+        "term": "corona",
+        "weight": 4.865
+      },
+      {
+        "term": "lockdown",
+        "weight": 4.199
+      },
+      {
+        "term": "covid",
+        "weight": 4.004
+      },
+      {
+        "term": "virus",
+        "weight": 3.668
+      },
+      {
+        "term": "news",
+        "weight": 3.623
+      },
+      {
+        "term": "china",
+        "weight": 3.529
+      },
+      {
+        "term": "cure",
+        "weight": 3.369
+      },
+      {
+        "term": "breaking",
+        "weight": 3.297
+      },
+      {
+        "term": "celebrities",
+        "weight": 3.221
+      },
+      {
+        "term": "caitlyn",
+        "weight": 2.916
+      },
+      {
+        "term": "kanye",
+        "weight": 2.883
+      },
+      {
+        "term": "indian",
+        "weight": 2.874
+      },
+      {
+        "term": "claim",
+        "weight": 2.818
+      }
+    ],
+    "genuine": [
+      {
+        "term": "covid covid",
+        "weight": 4.133
+      },
+      {
+        "term": "learn",
+        "weight": 3.803
+      },
+      {
+        "term": "data",
+        "weight": 3.636
+      },
+      {
+        "term": "indiafightscorona",
+        "weight": 3.603
+      },
+      {
+        "term": "testing",
+        "weight": 3.575
+      },
+      {
+        "term": "cases",
+        "weight": 3.569
+      },
+      {
+        "term": "transcript",
+        "weight": 3.233
+      },
+      {
+        "term": "season",
+        "weight": 3.098
+      },
+      {
+        "term": "states",
+        "weight": 3.081
+      },
+      {
+        "term": "risk",
+        "weight": 2.674
+      },
+      {
+        "term": "today",
+        "weight": 2.665
+      },
+      {
+        "term": "best",
+        "weight": 2.662
+      },
+      {
+        "term": "awards",
+        "weight": 2.505
+      },
+      {
+        "term": "tests",
+        "weight": 2.477
+      },
+      {
+        "term": "restrictions",
+        "weight": 2.396
+      }
+    ]
+  },
+  "sample_test_items": [
+    {
+      "title": "COVID-19 Fake News (CONSTRAINT 2021) \u2014 Genuine",
+      "source": "COVID-19 Fake News (CONSTRAINT 2021)",
+      "true_label": "Genuine",
+      "text": "Our new Can Compare 'College' tags make it easier to see the COVID impact on 'college towns'. This discovery of college-related outbreaks is only one of many insights to be pulled from this tool: https://t.co/a7UjmMsZxm https://t.co/Azz6ellBlM https://t.co/tVwEMZZPDh"
+    },
+    {
+      "title": "COVID-19 Fake News (CONSTRAINT 2021) \u2014 Fake",
+      "source": "COVID-19 Fake News (CONSTRAINT 2021)",
+      "true_label": "Fake",
+      "text": "\"The president looks like he was ahead of the curve \u2013 as you know he talks about this all the time \u2013 on shutting down travel from China.\""
+    },
+    {
+      "title": "FakeNewsNet (GossipCop) \u2014 Genuine",
+      "source": "FakeNewsNet (GossipCop)",
+      "true_label": "Genuine",
+      "text": "Selena Gomez\u2019s stylist shares five denim finds you need now"
+    },
+    {
+      "title": "FakeNewsNet (GossipCop) \u2014 Fake",
+      "source": "FakeNewsNet (GossipCop)",
+      "true_label": "Fake",
+      "text": "Party Before Prison? Chris Soules Heading To NYC During Fashion Week Before Trial"
+    },
+    {
+      "title": "FakeNewsNet (PolitiFact) \u2014 Genuine",
+      "source": "FakeNewsNet (PolitiFact)",
+      "true_label": "Genuine",
+      "text": "Assistant professor of economics at the Gatton College of Business and Economics at University of Kentucky"
+    },
+    {
+      "title": "FakeNewsNet (PolitiFact) \u2014 Fake",
+      "source": "FakeNewsNet (PolitiFact)",
+      "true_label": "Fake",
+      "text": "CALIFORNIA DEMOCRAT MAXINE WATERS CHARGED ON 3 COUNTS. DO YOU SUPPORT THIS?"
+    }
+  ]
+}

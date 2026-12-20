@@ -1,0 +1,21 @@
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Raw downloaded datasets (re-download via `python src/download_data.py`)
+data/raw/
+
+# Machine-specific shortcuts & environment files
+*.lnk
+.env
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
